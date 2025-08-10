@@ -1,0 +1,6 @@
+{
+  "name": "Team Wellness Tracker",
+  "description": "A web application for tracking daily wellness data from sports team players, sourced from a Google Sheet. It provides visualizations, trend analysis, and automated alerts for coaches to monitor player well-being.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
